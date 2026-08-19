@@ -1,0 +1,98 @@
+header h1{
+   text-align: center;
+   background-image: url(image/background_sheryl_portfolio.jpg);
+   border-radius:   100px;
+   padding: 50px 90px 50px 90px;
+}
+
+.moi{
+    width: 150px;
+    border-radius: 100px;
+}
+
+.presentation{
+    display: grid;
+    grid-template-columns:  0.5fr 2fr 2fr;
+    grid-template-rows: 2fr 2fr;
+    gap: 10px;
+    
+
+}
+
+
+
+.p {
+    border: 1px solid ;
+    padding: 25px; 
+    border-radius: 75px;
+    background-color: rgb(255, 172, 172);
+}
+
+.stage{
+   border: 1px solid ;
+    padding: 25px; 
+    border-radius: 75px; 
+    background-color: rgb(172, 172, 240) ;
+}
+
+.ambition{
+    margin-left: 60px;
+    margin-top: 150px;
+    border-left: 5px solid plum;
+}
+
+.Ambition {
+    border: 1px solid;
+    padding: 25px; 
+    border-radius: 75px;
+    background-color: rgb(129, 126, 240) ;
+}
+
+h2{
+    text-align: center;
+    background-image: url(image/background_sheryl_portfolio.jpg) ;
+    border: 5px solid;
+    margin-right: 250px;
+    margin-left: 250px;
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+}
+
+.skills{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+h4{
+    text-align: center;
+    border-bottom: 5px solid rgb(199, 172, 118);
+    border-left: 5px solid  rgb(199, 172, 118);
+    border-radius: 5px;
+    margin-right: 250px;
+    margin-left: 250px;
+
+    
+}
+
+.hs{
+    border: 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #E792FF;
+}
+
+.ss{
+    border: 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #C391FF;
+}
+
+
+
+
+
+
